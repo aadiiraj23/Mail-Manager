@@ -1,0 +1,33 @@
+{
+  "name": "email-automation-backend",
+  "version": "1.0.0",
+  "description": "Production-ready email automation system with scheduling and tracking",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "init-db": "node scripts/initDb.js",
+    "load-excel": "node scripts/loadExcel.js",
+    "create-sample": "node scripts/createSampleExcel.js"
+  },
+  "keywords": [
+    "email",
+    "automation",
+    "scheduler",
+    "nodemailer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.16",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
